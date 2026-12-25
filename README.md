@@ -175,9 +175,9 @@ More project details and demonstrations are available through my portfolio.
 
 ## Connect With Me
 
-- **GitHub:** [github.com/aditimarne](https://github.com/aditimarne)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Portfolio:** [Add your live portfolio URL]
+- **GitHub:** [https://github.com/aditimarne]
+- **LinkedIn:** [https://www.linkedin.com/in/aditimarne]
+- **Portfolio:** [https://aditi-portfolio-blond.vercel.app/]
 
 ---
 
