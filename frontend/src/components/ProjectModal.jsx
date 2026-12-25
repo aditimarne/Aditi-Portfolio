@@ -1,6 +1,6 @@
-import { useEffect } from "react";
 import { motion } from "framer-motion";
-import { X, Check, ExternalLink, Github, Image as ImageIcon } from "lucide-react";
+import { Check, ExternalLink, Github, Image as ImageIcon, X } from "lucide-react";
+import { useEffect } from "react";
 import { getLenis } from "../lib/scroll";
 
 export const ProjectModal = ({ project, onClose }) => {
@@ -60,12 +60,22 @@ export const ProjectModal = ({ project, onClose }) => {
                     <p className="mt-2 text-xs font-medium uppercase tracking-widest text-muted-foreground">{project.tag}</p>
                 ) : null}
 
-                <div className="mt-6 flex aspect-[16/7] items-center justify-center gap-2 rounded-xl border border-border bg-secondary/50 bg-grid">
-                    <ImageIcon className="h-6 w-6 text-teal-500/70" aria-hidden="true" />
-                    <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                        Screenshot placeholder — coming soon
-                    </p>
-                </div>
+                <div className="mt-6 aspect-[16/7] overflow-hidden rounded-xl border border-border bg-secondary/50">
+                    {project.image ? (
+                                <img
+                                    src={project.image}
+                                    alt={`${project.title} screenshot`}
+                                    className="h-full w-full object-cover"
+                                />
+                            ) : (
+                                <div className="flex h-full items-center justify-center gap-2">
+                                    <ImageIcon className="h-6 w-6 text-teal-500/70" />
+                                    <p className="font-mono text-[11px] text-muted-foreground">
+                                        Screenshot coming soon
+                                    </p>
+                                </div>
+                            )}
+                        </div>
 
                 <h4 className="mt-7 font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">What it does</h4>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{project.description}</p>

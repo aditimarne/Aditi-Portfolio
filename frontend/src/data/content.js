@@ -123,7 +123,7 @@ export const projects = [
             "Deployed on AWS EC2 (Docker, Nginx, HTTPS) and Vercel",
             "Fixed integration, configuration and server memory issues through debugging",
         ],
-        image: "/screenshots/project-1.jpg",
+        image: "/screenshots/chatsphere.png",
     },
     {
         id: "battery-health-prediction",
@@ -140,7 +140,7 @@ export const projects = [
             "Deployed as separate services on Hugging Face Spaces, Render and Vercel",
             "Resolved dependency, CORS and environment-configuration issues",
         ],
-        image: "/screenshots/project-2.jpg",
+        image: "/screenshots/battery-health.png",
     },
     {
         id: "smart-expense-splitter",
@@ -157,7 +157,7 @@ export const projects = [
             "Explored its backend architecture and database configuration",
             "Troubleshot build and environment issues",
         ],
-        image: null,
+        image: "/screenshots/Smartsplit.png",
     },
 ];
 
