@@ -85,7 +85,7 @@ const App = () => {
                 <div className="grain relative min-h-screen bg-background text-foreground">
                     <a
                         href="#home"
-                        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-teal-500 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-950"
+                        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-pink-500 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-950"
                     >
                         Skip to content
                     </a>

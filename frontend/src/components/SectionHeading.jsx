@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 export const SectionHeading = ({ index, eyebrow, title, lead, testid }) => (
     <div className="mb-14 md:mb-20" data-testid={testid}>
         <Reveal>
-            <p className="font-mono text-xs uppercase tracking-[0.28em] text-teal-500 dark:text-teal-400">
+            <p className="font-mono text-xs uppercase tracking-[0.28em] text-pink-500 dark:text-pink-400">
                 {index} — {eyebrow}
             </p>
         </Reveal>

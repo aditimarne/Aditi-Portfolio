@@ -59,14 +59,14 @@ export const Navbar = () => {
                             data-testid={`nav-link-${l.id}`}
                             className={`relative rounded-full px-4 py-2 text-sm transition-colors duration-300 ${
                                 active === l.id
-                                    ? "font-semibold text-teal-600 dark:text-teal-400"
+                                    ? "font-semibold text-pink-600 dark:text-pink-400"
                                     : "text-muted-foreground hover:text-foreground"
                             }`}
                         >
                             {active === l.id && (
                                 <motion.span
                                     layoutId="nav-pill"
-                                    className="absolute inset-0 -z-10 rounded-full border border-teal-500/25 bg-teal-500/10"
+                                    className="absolute inset-0 -z-10 rounded-full border border-pink-500/25 bg-pink-500/10"
                                     transition={{ type: "spring", bounce: 0.2, duration: 0.5 }}
                                 />
                             )}
@@ -80,7 +80,7 @@ export const Navbar = () => {
                         onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
                         data-testid="theme-toggle-button"
                         aria-label="Toggle light and dark theme"
-                        className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-[color,border-color] duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                        className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-[color,border-color] duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                     >
                         <motion.span
                             key={theme}
@@ -122,7 +122,7 @@ export const Navbar = () => {
                                     data-testid={`nav-mobile-link-${l.id}`}
                                     className={`border-b border-border/60 py-3.5 text-left text-sm ${
                                         active === l.id
-                                            ? "font-semibold text-teal-600 dark:text-teal-400"
+                                            ? "font-semibold text-pink-600 dark:text-pink-400"
                                             : "text-muted-foreground"
                                     }`}
                                 >

@@ -13,7 +13,7 @@ export const EditorialMarquee = () => (
                     key={item}
                     className="flex items-center gap-8 pr-8 font-mono text-[11px] uppercase tracking-[0.28em] text-muted-foreground"
                 >
-                    <span className="h-1.5 w-1.5 rotate-45 bg-teal-500/80" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 rotate-45 bg-pink-500/80" aria-hidden="true" />
                     <span>{item}</span>
                 </span>
             ))}

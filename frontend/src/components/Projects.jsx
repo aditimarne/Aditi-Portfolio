@@ -18,13 +18,13 @@ const MediaPlaceholder = ({ project, className = "" }) => (
             />
         ) : (
             <>
-                <ImageIcon className="h-7 w-7 text-teal-500/70" aria-hidden="true" />
+                <ImageIcon className="h-7 w-7 text-pink-500/70" aria-hidden="true" />
                 <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
                     Screenshot placeholder
                 </p>
             </>
         )}
-        <span className="absolute left-4 top-4 font-mono text-xs text-teal-600 dark:text-teal-400" aria-hidden="true">
+        <span className="absolute left-4 top-4 font-mono text-xs text-pink-600 dark:text-pink-400" aria-hidden="true">
             {project.index}
         </span>
     </div>
@@ -40,7 +40,7 @@ const LiveLinks = ({ project }) => (
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
                 data-testid={`project-live-demo-${project.id}`}
-                className="inline-flex items-center gap-1.5 rounded-full border border-teal-500/30 bg-teal-500/10 px-4 py-2 text-xs font-semibold text-teal-700 transition-colors duration-300 hover:bg-teal-500 hover:text-slate-950 dark:text-teal-300"
+                className="inline-flex items-center gap-1.5 rounded-full border border-pink-500/30 bg-pink-500/10 px-4 py-2 text-xs font-semibold text-pink-700 transition-colors duration-300 hover:bg-pink-500 hover:text-slate-950 dark:text-pink-300"
             >
                 <ExternalLink className="h-3.5 w-3.5" />
                 {l.label}
@@ -81,7 +81,7 @@ export const Projects = () => {
                                         setOpenProject(p);
                                     }
                                 }}
-                                className={`group flex h-full cursor-pointer flex-col gap-6 rounded-2xl border border-border bg-card p-6 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-teal-500/40 hover:shadow-glow md:p-8 ${
+                                className={`group flex h-full cursor-pointer flex-col gap-6 rounded-2xl border border-border bg-card p-6 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-pink-500/40 hover:shadow-glow md:p-8 ${
                                     i === 0 ? "lg:flex-row lg:items-center" : ""
                                 }`}
                             >
@@ -90,11 +90,11 @@ export const Projects = () => {
                                     className={`aspect-[16/9] w-full ${i === 0 ? "lg:max-w-sm lg:shrink-0" : ""}`}
                                 />
                                 <div className="flex flex-col">
-                                    <h3 className="font-display text-xl font-semibold tracking-tight transition-colors duration-300 group-hover:text-teal-600 dark:group-hover:text-teal-300 md:text-2xl">
+                                    <h3 className="font-display text-xl font-semibold tracking-tight transition-colors duration-300 group-hover:text-pink-600 dark:group-hover:text-pink-300 md:text-2xl">
                                         {p.title}
                                     </h3>
                                     {p.tag ? (
-                                        <p className="mt-1.5 text-xs font-medium uppercase tracking-widest text-teal-600 dark:text-teal-400">
+                                        <p className="mt-1.5 text-xs font-medium uppercase tracking-widest text-pink-600 dark:text-pink-400">
                                             {p.tag}
                                         </p>
                                     ) : null}
@@ -117,7 +117,7 @@ export const Projects = () => {
                                             rel="noopener noreferrer"
                                             onClick={(e) => e.stopPropagation()}
                                             data-testid={`project-github-${p.id}`}
-                                            className="inline-flex items-center gap-1.5 rounded-full border border-border px-4 py-2 text-xs font-semibold text-muted-foreground transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                                            className="inline-flex items-center gap-1.5 rounded-full border border-border px-4 py-2 text-xs font-semibold text-muted-foreground transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                                         >
                                             <Github className="h-3.5 w-3.5" />
                                             GitHub

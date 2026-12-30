@@ -7,7 +7,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/aditimarne",
     github: "https://github.com/aditimarne",
     badge: "Available for full-time fresher roles",
-    cvUrl: "/Aditi-Marne-CV.pdf",
+    cvUrl: "/documents/Aditi_Marne_CV.pdf",
 };
 
 export const navLinks = [
@@ -28,7 +28,7 @@ export const typingPhrases = [
 
 export const about = {
     paragraph:
-        "B.E. Computer Engineering graduate (2025) from Savitribai Phule Pune University who builds full-stack web applications with Python (FastAPI, Django REST Framework) backends and React.js, Next.js, TypeScript and Angular frontends, backed by PostgreSQL and MongoDB. I deploy my projects myself on AWS EC2, Vercel, Render and Hugging Face Spaces using Docker, Nginx and HTTPS, and I like tracing bugs to their root cause. 1st Prize winner at Webathon 3.0 and MEAN/MERN Stack certified. Open to roles in Pune, Mumbai, Bangalore and Hyderabad.",
+        "Hello, I'm Aditi, a full stack developer from Pune who enjoys turning ideas into working, deployed products. I work across the stack using Python, Java, JavaScript, TypeScript, FastAPI, Django REST Framework, React, Next.js, Angular, Spring Boot, PostgreSQL and MongoDB. I've independently built and deployed two applications: a Battery Health Prediction Platform using machine learning and an AI-powered Learning Companion with authentication, session history and AI conversations. I've gained hands-on experience with REST APIs, Docker, AWS EC2, Nginx, Render, Vercel, Git and troubleshooting deployment issues. I also completed a six-month Angular development internship and am continuously expanding my skills. I'm looking for a full-time software developer role where I can build real-world products and grow with a team. Take a look at my projects below or get in touch!",
     openTo: ["Pune", "Mumbai", "Bangalore", "Hyderabad"],
     platforms: ["AWS EC2", "Vercel", "Render", "Hugging Face Spaces", "Docker", "Nginx", "HTTPS / SSL"],
 };

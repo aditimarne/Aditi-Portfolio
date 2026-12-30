@@ -22,9 +22,9 @@ export const Skills = () => (
                             key={group.id}
                             delay={(i % 3) * 0.08}
                             data-testid={`skill-card-${group.id}`}
-                            className="h-full rounded-2xl border border-border bg-card p-7 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-teal-500/40 hover:shadow-glow"
+                            className="h-full rounded-2xl border border-border bg-card p-7 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-pink-500/40 hover:shadow-glow"
                         >
-                            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent text-teal-600 dark:text-teal-300">
+                            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent text-pink-600 dark:text-pink-300">
                                 <Icon className="h-5 w-5" aria-hidden="true" />
                             </div>
                             <h3 className="mt-5 font-display text-lg font-semibold">{group.name}</h3>
@@ -32,7 +32,7 @@ export const Skills = () => (
                                 {group.items.map((item) => (
                                     <span
                                         key={item}
-                                        className="rounded-full border border-border bg-secondary/60 px-3 py-1 text-xs font-medium text-muted-foreground transition-colors duration-300 hover:border-teal-500/40 hover:text-teal-600 dark:hover:text-teal-300"
+                                        className="rounded-full border border-border bg-secondary/60 px-3 py-1 text-xs font-medium text-muted-foreground transition-colors duration-300 hover:border-pink-500/40 hover:text-pink-600 dark:hover:text-pink-300"
                                     >
                                         {item}
                                     </span>

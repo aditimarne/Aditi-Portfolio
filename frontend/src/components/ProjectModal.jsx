@@ -47,12 +47,12 @@ export const ProjectModal = ({ project, onClose }) => {
                     autoFocus
                     data-testid="project-modal-close"
                     aria-label="Close project details"
-                    className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                    className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                 >
                     <X className="h-4 w-4" />
                 </button>
 
-                <p className="font-mono text-xs uppercase tracking-[0.28em] text-teal-600 dark:text-teal-400">
+                <p className="font-mono text-xs uppercase tracking-[0.28em] text-pink-600 dark:text-pink-400">
                     Project {project.index}
                 </p>
                 <h3 className="mt-3 pr-10 font-display text-2xl font-bold tracking-tight">{project.title}</h3>
@@ -69,7 +69,7 @@ export const ProjectModal = ({ project, onClose }) => {
                                 />
                             ) : (
                                 <div className="flex h-full items-center justify-center gap-2">
-                                    <ImageIcon className="h-6 w-6 text-teal-500/70" />
+                                    <ImageIcon className="h-6 w-6 text-pink-500/70" />
                                     <p className="font-mono text-[11px] text-muted-foreground">
                                         Screenshot coming soon
                                     </p>
@@ -84,7 +84,7 @@ export const ProjectModal = ({ project, onClose }) => {
                 <ul className="mt-3 space-y-2.5">
                     {project.highlights.map((h) => (
                         <li key={h} className="flex gap-2.5 text-sm text-muted-foreground">
-                            <Check className="mt-0.5 h-4 w-4 shrink-0 text-teal-500" aria-hidden="true" />
+                            <Check className="mt-0.5 h-4 w-4 shrink-0 text-pink-500" aria-hidden="true" />
                             {h}
                         </li>
                     ))}
@@ -109,7 +109,7 @@ export const ProjectModal = ({ project, onClose }) => {
                             target="_blank"
                             rel="noopener noreferrer"
                             data-testid={`project-modal-live-${project.id}`}
-                            className="inline-flex items-center gap-2 rounded-full bg-teal-500 px-5 py-2.5 text-xs font-semibold text-slate-950 transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-glow"
+                            className="inline-flex items-center gap-2 rounded-full bg-pink-500 px-5 py-2.5 text-xs font-semibold text-slate-950 transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-glow"
                         >
                             <ExternalLink className="h-3.5 w-3.5" />
                             {l.label}
@@ -120,7 +120,7 @@ export const ProjectModal = ({ project, onClose }) => {
                         target="_blank"
                         rel="noopener noreferrer"
                         data-testid={`project-modal-github-${project.id}`}
-                        className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-semibold text-muted-foreground transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                        className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-semibold text-muted-foreground transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                     >
                         <Github className="h-3.5 w-3.5" />
                         GitHub

@@ -1,13 +1,13 @@
-import { useRef, useContext } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { Github, Linkedin, Mail, Download, ArrowRight } from "lucide-react";
+import { ArrowRight, Download, Github, Linkedin, Mail } from "lucide-react";
+import { useContext, useRef } from "react";
 import { profile, typingPhrases } from "../data/content";
-import ParticleField from "./ParticleField";
-import TypingLine from "./TypingLine";
-import Monogram from "./Monogram";
-import { MaskedLine } from "./Reveal";
 import { scrollToId } from "../lib/scroll";
 import { ThemeContext } from "../lib/theme";
+import Monogram from "./Monogram";
+import ParticleField from "./ParticleField";
+import { MaskedLine } from "./Reveal";
+import TypingLine from "./TypingLine";
 
 const socials = [
     { icon: Github, href: profile.github, label: "Aditi Ajay Marne on GitHub", testid: "hero-github-link" },
@@ -30,11 +30,11 @@ export const Hero = () => {
         >
             <div className="absolute inset-0 bg-grid" aria-hidden="true" />
             <div
-                className="absolute -top-24 right-[8%] h-96 w-96 rounded-full bg-teal-500/10 blur-3xl"
+                className="absolute -top-24 right-[8%] h-96 w-96 rounded-full bg-pink-500/10 blur-3xl"
                 aria-hidden="true"
             />
             <div
-                className="absolute bottom-[-10%] left-[-8%] h-[26rem] w-[26rem] rounded-full bg-teal-400/10 blur-3xl"
+                className="absolute bottom-[-10%] left-[-8%] h-[26rem] w-[26rem] rounded-full bg-pink-400/10 blur-3xl"
                 aria-hidden="true"
             />
             <ParticleField theme={theme} />
@@ -46,11 +46,11 @@ export const Hero = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.6, delay: 0.05 }}
                         data-testid="hero-availability-badge"
-                        className="inline-flex w-fit items-center gap-2.5 rounded-full border border-teal-500/30 bg-teal-500/10 px-4 py-1.5 text-xs font-medium text-teal-700 dark:text-teal-300"
+                        className="inline-flex w-fit items-center gap-2.5 rounded-full border border-pink-500/30 bg-pink-500/10 px-4 py-1.5 text-xs font-medium text-pink-700 dark:text-pink-300"
                     >
                         <span className="relative flex h-2 w-2" aria-hidden="true">
-                            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal-400 opacity-75" />
-                            <span className="relative inline-flex h-2 w-2 rounded-full bg-teal-400" />
+                            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-pink-400 opacity-75" />
+                            <span className="relative inline-flex h-2 w-2 rounded-full bg-pink-400" />
                         </span>
                         {profile.badge}
                     </motion.div>
@@ -58,7 +58,7 @@ export const Hero = () => {
                     <h1 className="mt-7 font-display text-[clamp(2.6rem,7.5vw,5.6rem)] font-extrabold leading-[0.98] tracking-tight">
                         <MaskedLine delay={0.15}>Aditi Ajay</MaskedLine>
                         <MaskedLine delay={0.28}>
-                            <span className="text-gradient-teal">Marne</span>
+                            <span className="text-gradient-pink">Marne</span>
                         </MaskedLine>
                     </h1>
 
@@ -82,16 +82,16 @@ export const Hero = () => {
                         <button
                             onClick={() => scrollToId("projects")}
                             data-testid="hero-view-projects-button"
-                            className="group inline-flex items-center gap-2 rounded-full bg-teal-500 px-7 py-3 text-sm font-semibold text-slate-950 transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-glow"
+                            className="group inline-flex items-center gap-2 rounded-full bg-pink-500 px-7 py-3 text-sm font-semibold text-slate-950 transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-glow"
                         >
                             View Projects
                             <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                         </button>
                         <a
                             href={profile.cvUrl}
-                            download
+                            download="Aditi_Marne_CV.pdf"
                             data-testid="hero-download-cv-button"
-                            className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-7 py-3 text-sm font-semibold backdrop-blur transition-[border-color,color] duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                            className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-7 py-3 text-sm font-semibold backdrop-blur transition-[border-color,color] duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                         >
                             Download CV
                             <Download className="h-4 w-4" />
@@ -119,7 +119,7 @@ export const Hero = () => {
                                 rel="noopener noreferrer"
                                 aria-label={label}
                                 data-testid={testid}
-                                className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-muted-foreground transition-[color,border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                                className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-muted-foreground transition-[color,border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                             >
                                 <Icon className="h-[18px] w-[18px]" />
                             </a>
@@ -130,11 +130,11 @@ export const Hero = () => {
                 <div className="hidden justify-center lg:col-span-5 lg:flex">
                     <motion.div style={{ y: crestY }} className="relative w-fit">
                         <div
-                            className="absolute inset-0 scale-125 rounded-full bg-teal-500/15 blur-[70px]"
+                            className="absolute inset-0 scale-125 rounded-full bg-pink-500/15 blur-[70px]"
                             aria-hidden="true"
                         />
                         <div
-                            className="absolute -inset-7 animate-spin-slow rounded-full border border-dashed border-teal-500/30"
+                            className="absolute -inset-7 animate-spin-slow rounded-full border border-dashed border-pink-500/30"
                             aria-hidden="true"
                         />
                         <motion.div
@@ -158,9 +158,9 @@ export const Hero = () => {
                 <motion.span
                     animate={{ y: [0, 8, 0] }}
                     transition={{ repeat: Infinity, duration: 1.8, ease: "easeInOut" }}
-                    className="flex h-9 w-5 justify-center rounded-full border-2 border-muted-foreground/40 pt-1.5"
+                   className="flex h-9 w-5 justify-center rounded-full border-2 border-pink-500/60 pt-1.5"
                 >
-                    <span className="h-1.5 w-1 rounded-full bg-teal-400" />
+                    <span className="h-1.5 w-1 rounded-full bg-pink-400" />
                 </motion.span>
             </motion.div>
         </section>

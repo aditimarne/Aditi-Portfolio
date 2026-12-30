@@ -11,7 +11,7 @@ export const Footer = () => {
                 <div className="flex items-center gap-3" data-testid="footer-brand">
                     <Monogram size={34} className="rounded-lg" />
                     <div>
-                        <p className="text-sm font-semibold">© {year} {profile.name}</p>
+                        <p className="text-sm font-semibold"> {profile.name}</p>
                         <p className="mt-0.5 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
                             {profile.location}
                         </p>
@@ -23,20 +23,20 @@ export const Footer = () => {
                             key={l.id}
                             onClick={() => scrollToId(l.id)}
                             data-testid={`footer-link-${l.id}`}
-                            className="text-xs text-muted-foreground transition-colors duration-300 hover:text-teal-600 dark:hover:text-teal-300"
+                            className="text-xs text-muted-foreground transition-colors duration-300 hover:text-pink-600 dark:hover:text-pink-300"
                         >
                             {l.label}
                         </button>
                     ))}
                 </nav>
                 <div className="flex gap-3">
-                    <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-testid="footer-github-link" className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300">
+                    <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-testid="footer-github-link" className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300">
                         <Github className="h-4 w-4" />
                     </a>
-                    <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-testid="footer-linkedin-link" className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300">
+                    <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-testid="footer-linkedin-link" className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300">
                         <Linkedin className="h-4 w-4" />
                     </a>
-                    <a href={`mailto:${profile.email}`} aria-label="Email" data-testid="footer-email-link" className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300">
+                    <a href={`mailto:${profile.email}`} aria-label="Email" data-testid="footer-email-link" className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300">
                         <Mail className="h-4 w-4" />
                     </a>
                 </div>

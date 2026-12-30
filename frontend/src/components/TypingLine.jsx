@@ -31,11 +31,11 @@ const TypingLine = ({ phrases, className = "" }) => {
     }, [text, deleting, phraseIdx, phrases]);
 
     return (
-        <p className={`font-mono text-teal-600 dark:text-teal-400 ${className}`} aria-live="polite">
+        <p className={`font-mono text-pink-600 dark:text-pink-400 ${className}`} aria-live="polite">
             <span className="mr-2 select-none text-slate-400 dark:text-slate-500">&gt;</span>
             {text}
             <span
-                className="ml-1 inline-block h-5 w-[2px] translate-y-[3px] animate-pulse bg-teal-500 dark:bg-teal-400"
+                className="ml-1 inline-block h-5 w-[2px] translate-y-[3px] animate-pulse bg-pink-500 dark:bg-pink-400"
                 aria-hidden="true"
             />
         </p>

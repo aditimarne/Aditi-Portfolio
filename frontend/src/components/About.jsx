@@ -5,7 +5,7 @@ import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
 const cardClass =
-    "rounded-2xl border border-border bg-card p-7 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-teal-500/40 hover:shadow-glow md:p-9";
+    "rounded-2xl border border-border bg-card p-7 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-pink-500/40 hover:shadow-glow md:p-9";
 
 const IstClock = () => {
     const [time, setTime] = useState("");
@@ -22,7 +22,7 @@ const IstClock = () => {
         return () => clearInterval(id);
     }, []);
     return (
-        <p className="mt-4 font-mono text-4xl font-semibold tracking-tight text-teal-600 dark:text-teal-300" data-testid="about-ist-clock">
+        <p className="mt-4 font-mono text-4xl font-semibold tracking-tight text-pink-600 dark:text-pink-300" data-testid="about-ist-clock">
             {time}
             <span className="ml-2 align-middle font-sans text-xs font-normal text-muted-foreground">IST (UTC+05:30)</span>
         </p>
@@ -35,13 +35,13 @@ export const About = () => (
             <SectionHeading index="01" eyebrow="About" title="Engineering with intent" />
             <div className="grid gap-5 md:grid-cols-3">
                 <Reveal className={`${cardClass} md:col-span-2`} data-testid="about-card-narrative">
-                    <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-teal-600 dark:text-teal-400">Who I am</p>
+                    <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-pink-600 dark:text-pink-400">Who I am</p>
                     <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
                         {about.paragraph}
                     </p>
                 </Reveal>
                 <Reveal delay={0.1} className={cardClass} data-testid="about-card-location">
-                    <MapPin className="h-6 w-6 text-teal-500" aria-hidden="true" />
+                    <MapPin className="h-6 w-6 text-pink-500" aria-hidden="true" />
                     <h3 className="mt-4 font-display text-xl font-semibold">Pune, India</h3>
                     <IstClock />
                     <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">Open to roles in</p>
@@ -59,7 +59,7 @@ export const About = () => (
                 <Reveal delay={0.05} className={`${cardClass} md:col-span-3`} data-testid="about-card-deployment">
                     <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
                         <div>
-                            <Rocket className="h-6 w-6 text-teal-500" aria-hidden="true" />
+                            <Rocket className="h-6 w-6 text-pink-500" aria-hidden="true" />
                             <h3 className="mt-4 font-display text-xl font-semibold">I deploy my own projects</h3>
                             <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
                                 End to end, with Docker, Nginx and HTTPS — the same stack I use to ship my live apps.
@@ -69,7 +69,7 @@ export const About = () => (
                             {about.platforms.map((p) => (
                                 <span
                                     key={p}
-                                    className="rounded-full border border-teal-500/25 bg-teal-500/10 px-3 py-1 text-xs font-medium text-teal-700 dark:text-teal-300"
+                                    className="rounded-full border border-pink-500/25 bg-pink-500/10 px-3 py-1 text-xs font-medium text-pink-700 dark:text-pink-300"
                                 >
                                     {p}
                                 </span>

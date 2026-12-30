@@ -5,7 +5,7 @@ import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
 const inputClass =
-    "w-full rounded-xl border border-input bg-background/60 px-4 py-3 text-sm outline-none transition-colors duration-300 placeholder:text-muted-foreground/60 focus:border-teal-500/60";
+    "w-full rounded-xl border border-input bg-background/60 px-4 py-3 text-sm outline-none transition-colors duration-300 placeholder:text-muted-foreground/60 focus:border-pink-500/60";
 
 export const Contact = () => {
     const [status, setStatus] = useState("");
@@ -60,7 +60,7 @@ export const Contact = () => {
                                 data-testid="contact-email-link"
                                 className="group inline-flex w-fit items-center gap-3 text-sm font-medium text-foreground"
                             >
-                                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 group-hover:border-teal-500/50 group-hover:text-teal-600 dark:group-hover:text-teal-300">
+                                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 group-hover:border-pink-500/50 group-hover:text-pink-600 dark:group-hover:text-pink-300">
                                     <Mail className="h-4 w-4" />
                                 </span>
                                 {profile.email}
@@ -71,7 +71,7 @@ export const Contact = () => {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     data-testid="contact-linkedin-button"
-                                    className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-semibold transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                                    className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-semibold transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                                 >
                                     <Linkedin className="h-4 w-4" />
                                     LinkedIn
@@ -81,7 +81,7 @@ export const Contact = () => {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     data-testid="contact-github-button"
-                                    className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-semibold transition-colors duration-300 hover:border-teal-500/50 hover:text-teal-600 dark:hover:text-teal-300"
+                                    className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-semibold transition-colors duration-300 hover:border-pink-500/50 hover:text-pink-600 dark:hover:text-pink-300"
                                 >
                                     <Github className="h-4 w-4" />
                                     GitHub
@@ -118,7 +118,7 @@ export const Contact = () => {
                                 type="submit"
                                 disabled={status === "sending"}
                                 data-testid="contact-submit-button"
-                                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-teal-500 py-3.5 text-sm font-semibold text-slate-950 transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-glow disabled:cursor-not-allowed disabled:opacity-70"
+                                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-pink-500 py-3.5 text-sm font-semibold text-slate-950 transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-glow disabled:cursor-not-allowed disabled:opacity-70"
                             >
                                 <Send className="h-4 w-4" />
                                 {status === "sending" ? "Sending..." : "Send Message"}
@@ -126,7 +126,7 @@ export const Contact = () => {
                             {status === "error" ? (
                                 <p className="text-xs text-muted-foreground" data-testid="contact-status-message" aria-live="polite">
                                     Couldn't send just now —{" "}
-                                    <a href={fallbackHref} data-testid="contact-mailto-fallback" className="text-teal-600 underline dark:text-teal-300">
+                                    <a href={fallbackHref} data-testid="contact-mailto-fallback" className="text-pink-600 underline dark:text-pink-300">
                                         open your email app
                                     </a>{" "}
                                     instead, or try again shortly.

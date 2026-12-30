@@ -17,9 +17,9 @@ const ParticleField = ({ theme = "dark" }) => {
         const LINK_DIST = 110;
 
         const palette =
-            theme === "light"
-                ? { dot: "13, 148, 136", line: "13, 148, 136", alpha: 0.55 }
-                : { dot: "45, 212, 191", line: "20, 184, 166", alpha: 0.5 };
+        theme === "light"
+        ? { dot: "236, 72, 153", line: "190, 24, 93", alpha: 0.55 }
+        : { dot: "244, 114, 182", line: "236, 72, 153", alpha: 0.5 };
 
         const resize = () => {
             const rect = canvas.parentElement.getBoundingClientRect();

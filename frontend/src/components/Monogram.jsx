@@ -14,11 +14,11 @@ export const Monogram = ({ size = 48, className = "" }) => {
         >
             <defs>
                 <linearGradient id={`am-${id}`} x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stopColor="#2dd4bf" />
-                    <stop offset="1" stopColor="#0f766e" />
+                    <stop offset="0" stopColor="#ec4899" />
+                    <stop offset="1" stopColor="#9d174d" />
                 </linearGradient>
             </defs>
-            <rect x="3" y="3" width="94" height="94" rx="20" fill="hsl(204 33% 5%)" />
+            <rect x="3" y="3" width="94" height="94" rx="20" fill="#831843" />
             <rect
                 x="5"
                 y="5"
@@ -37,7 +37,7 @@ export const Monogram = ({ size = 48, className = "" }) => {
                 strokeLinecap="round"
                 strokeLinejoin="round"
             />
-            <path d="M32.5 58.5 H47.5" stroke="#2dd4bf" strokeWidth="4.5" strokeLinecap="round" />
+            <path d="M32.5 58.5 H47.5" stroke="#ec4899" strokeWidth="4.5" strokeLinecap="round" />
             <path
                 d="M54 72 V30 L67 50 L80 30 V72"
                 stroke={`url(#am-${id})`}
