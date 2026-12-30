@@ -56,9 +56,8 @@ export const Hero = () => {
                     </motion.div>
 
                     <h1 className="mt-7 font-display text-[clamp(2.6rem,7.5vw,5.6rem)] font-extrabold leading-[0.98] tracking-tight">
-                        <MaskedLine delay={0.15}>Aditi Ajay</MaskedLine>
-                        <MaskedLine delay={0.28}>
-                            <span className="text-gradient-pink">Marne</span>
+                        <MaskedLine delay={0.15}>
+                            Aditi <span className="text-gradient-pink">Marne</span>
                         </MaskedLine>
                     </h1>
 
